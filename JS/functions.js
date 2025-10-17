@@ -86,7 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
 const loadPokemons = async () => {
     const pokemonGrid = document.getElementById("pokemon-grid");
     try {
-        const response = await axios.get("https://pokeapi.co/api/v2/pokemon", {params: {limit:50}});
+        const response = await axios.get("https://pokeapi.co/api/v2/pokemon", {params: {limit:10}});
         const pokemons = response.data.results;
 
         pokemonGrid.innerHTML = '';
