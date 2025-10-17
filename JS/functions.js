@@ -104,6 +104,7 @@ const loadPokemons = async () => {
 
 document.addEventListener("DOMContentLoaded", loadPokemons)
 
+
 const searchPokemon = async () => {
     const pokemonName = document.getElementById('pokemon-search').value.toLowerCase();
     if (pokemonName) {
